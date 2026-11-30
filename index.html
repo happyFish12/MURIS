@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning">
+  <meta name="description" content="Project page for MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning. Materials coming soon.">
+  <meta name="keywords" content="MURIS, Indoor Spatial Reasoning, Map-Centric Multimodal Model, Multimodal LLM, Spatial Intelligence, Benchmark, AI">
+  <meta name="author" content="Ming-Ming Yu, Yu Bai, Yanghong Mei, Ziyi Bai, Yi Chen, Guiyu Zhao, Börje F. Karlsson, Wenjun Wu">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MURIS Project Page">
+  <meta property="og:title" content="MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning">
+  <meta property="og:description" content="Materials coming soon.">
+  <meta property="og:url" content="https://happyfish12.github.io/MURIS/">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning">
+  <meta name="twitter:description" content="Materials coming soon.">
+
+  <!-- Google Scholar / Academic Metadata -->
+  <meta name="citation_title" content="MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning">
+  <meta name="citation_author" content="Yu, Ming-Ming">
+  <meta name="citation_author" content="Bai, Yu">
+  <meta name="citation_author" content="Mei, Yanghong">
+  <meta name="citation_author" content="Bai, Ziyi">
+  <meta name="citation_author" content="Chen, Yi">
+  <meta name="citation_author" content="Zhao, Guiyu">
+  <meta name="citation_author" content="Karlsson, Börje F.">
+  <meta name="citation_author" content="Wu, Wenjun">
+  <meta name="citation_publication_date" content="2026">
+
+  <meta name="theme-color" content="#2563eb">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+  <title>MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+  <link rel="apple-touch-icon" href="static/images/favicon.ico">
+
+  <!-- Critical CSS -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <!-- Non-critical CSS -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Deferred JavaScript -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+</head>
+<body>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-body">
+        <div class="container is-max-desktop">
+          <div class="columns is-centered">
+            <div class="column has-text-centered">
+
+              <h1 class="title is-2 publication-title">
+                MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning
+              </h1>
+
+              <!-- Authors -->
+              <div class="is-size-5 publication-authors">
+                <span class="author-block">Ming-Ming Yu<sup>1,2</sup>,</span>
+                <span class="author-block">Yu Bai<sup>2</sup>,</span>
+                <span class="author-block">Yanghong Mei<sup>3,4</sup>,</span>
+                <span class="author-block">Ziyi Bai<sup>2</sup>,</span>
+                <br>
+                <span class="author-block">Yi Chen<sup>3,4</sup>,</span>
+                <span class="author-block">Guiyu Zhao<sup>3,4</sup>,</span>
+                <span class="author-block">B&ouml;rje F. Karlsson<sup>2,&dagger;</sup>,</span>
+                <span class="author-block">Wenjun Wu<sup>1,5,&dagger;</sup></span>
+              </div>
+
+              <!-- Affiliations -->
+              <div class="is-size-6 publication-authors publication-affiliations">
+                <span class="affiliation-block"><sup>1</sup>Beihang University</span>
+                <span class="affiliation-block"><sup>2</sup>Beijing Academy of Artificial Intelligence (BAAI)</span>
+                <br>
+                <span class="affiliation-block"><sup>3</sup>Institute of Automation, Chinese Academy of Sciences</span>
+                <span class="affiliation-block"><sup>4</sup>University of Chinese Academy of Sciences</span>
+                <br>
+                <span class="affiliation-block"><sup>5</sup>Hangzhou International Innovation Institute, Beihang University</span>
+                <div class="eql-cntrb" style="margin-top: 0.5rem;">
+                  <span><sup>&dagger;</sup>Corresponding authors</span>
+                </div>
+              </div>
+
+              <!-- Placeholder Notice -->
+              <div>
+                <div class="coming-soon-banner">
+                  <i class="fas fa-hourglass-half" aria-hidden="true"></i>
+                  <span>Materials coming soon</span>
+                </div>
+              </div>
+
+              <!-- TODO: Uncomment publication links below when arXiv / Code / Benchmark are ready
+              <div class="column has-text-centered" style="margin-top: 1.5rem;">
+                <div class="publication-links">
+                  <span class="link-block">
+                    <a href="https://arxiv.org/pdf/XXXX.XXXXX.pdf" target="_blank"
+                       class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                      <span>Paper</span>
+                    </a>
+                  </span>
+
+                  <span class="link-block">
+                    <a href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank"
+                       class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon"><i class="ai ai-arxiv"></i></span>
+                      <span>arXiv</span>
+                    </a>
+                  </span>
+
+                  <span class="link-block">
+                    <a href="https://github.com/happyFish12/MURIS" target="_blank"
+                       class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon"><i class="fab fa-github"></i></span>
+                      <span>Code</span>
+                    </a>
+                  </span>
+
+                  <span class="link-block">
+                    <a href="https://huggingface.co/datasets/YOUR_ORG/MURIS" target="_blank"
+                       class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon"><i class="fas fa-database"></i></span>
+                      <span>Benchmark</span>
+                    </a>
+                  </span>
+                </div>
+              </div>
+              -->
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TODO: Uncomment Abstract & BibTeX sections below when releasing full materials
+    <section class="section hero is-light">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3">Abstract</h2>
+            <div class="content has-text-justified">
+              <p>
+                Insert paper abstract here.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="BibTeX">
+      <div class="container is-max-desktop content">
+        <div class="bibtex-header">
+          <h2 class="title">BibTeX</h2>
+          <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+            <i class="fas fa-copy"></i>
+            <span class="copy-text">Copy</span>
+          </button>
+        </div>
+        <pre id="bibtex-code"><code>@article{yu2026muris,
+  title={MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning},
+  author={Yu, Ming-Ming and Bai, Yu and Mei, Yanghong and Bai, Ziyi and Chen, Yi and Zhao, Guiyu and Karlsson, B{\"o}rje F. and Wu, Wenjun},
+  journal={arXiv preprint},
+  year={2026},
+  url={https://happyfish12.github.io/MURIS/}
+}</code></pre>
+      </div>
+    </section>
+    -->
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content has-text-centered">
+            <p>
+              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+              <br>
+              This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
